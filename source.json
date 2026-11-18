@@ -12,6 +12,7 @@
         "text":"View on GitHub"
     },
     "githubRepos": [
-        "Azelrack/VRChat-UdonAvatarScaler"
+        "Azelrack/VRChat-UdonAvatarScaler",
+        "Azelrack/VRChat-UdonPlayerPickup"
     ]
 }
